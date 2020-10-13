@@ -13,6 +13,7 @@ The sources of these events can be enemy or friendly players (NPCs possible but 
 
 Example screenshot of setting up alerts in the options window:
 https://ibb.co/CsRwwCd
+![setup alert](https://ibb.co/CsRwwCd)
 
 
 
