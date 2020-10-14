@@ -15,3 +15,8 @@ The addon comes with a soundpack of around 100 pvp relevant text-to-speech alert
 
 Example screenshot of setting up alerts in the options window:
 ![Setup aura alerts](https://github.com/Nomar111/AlertMe/blob/master/Wiki/2020-10-14%2001_41_47-World%20of%20Warcraft.png)
+
+Possible features in the future:
+* Enemy cooldowns
+* Communication of relevant combatlog info between addon users
+* Icons for visualization
