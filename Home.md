@@ -2,7 +2,7 @@
 
 ## Introduction
 AlertMe is a World of Warcraft Classic addon, mainly directed to PvPers. It offers a variety of alerts:
-- text as in chat messages (for you and others)
+- text as in chat messages (for you and/or friendly players)
 - a scrollling text frame
 - sounds
 - progress bars
