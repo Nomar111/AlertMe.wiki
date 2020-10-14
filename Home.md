@@ -29,9 +29,9 @@ The addon comes with a package of around 100 pvp relevant text-to-speech sounds,
 - Testing, Bugfixing & getting release-ready
 - Documentation
 
-### Possible features in the future:
-* Enemy cooldown tracking
+### Possible future features:
 * Icons for visualization
+* Enemy cooldown tracking
 * Communication of relevant combatlog info between addon users
 
 ### Shoutouts to:
