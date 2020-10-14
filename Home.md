@@ -23,7 +23,7 @@ The addon comes with a package of around 100 pvp relevant text-to-speech sounds,
 
 
 ## Example screenshot
-![Setup aura alerts](https://github.com/Nomar111/AlertMe/blob/master/Wiki/2020-10-14%2001_41_47-World%20of%20Warcraft.png)
+![Alert setup](https://github.com/Nomar111/AlertMe/blob/master/Wiki/Alert_Gain.png)
 
 ### Next up:
 - Testing, Bugfixing & getting release-ready
