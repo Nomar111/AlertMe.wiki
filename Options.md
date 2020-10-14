@@ -13,5 +13,12 @@ Set up AlertMe's own scrolling text frame here, which you can use instead of tex
 Set up progess bars here which can be used for displaying (de)buff durations.
 ![Bar setup](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_bars.png)
 
+### Messages
+Configuration for standard chat messages per combatlog event (can be overriden in alert options).
+
+### Profiles
+Standard Ace3 profile management. There is one profile called "Examples" from which you can copy some alert settings.
+
+
 
 
