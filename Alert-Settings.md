@@ -7,3 +7,9 @@ You can delete any alert by clicking the red "x" button.
 If you just want to deactivate a certain alert, uncheck the "Active" checkbox.
 
 ![Setup new alert](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_spell_selection.png)
+
+### Add Spells & Auras
+Depending on the event section you can add several spells or auras to that alert. Just be aware that those spells/auras will share the rest of their settings with each other, with one exception: sounds.
+
+To add a spell/aura just click into the input text field. A autocompletion feature  will help you in entering valid spells.
+
