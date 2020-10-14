@@ -6,7 +6,8 @@ AlertMe is a World of Warcraft Classic addon, mainly directed to PvPers. It offe
 - a scrollling text frame
 - sounds
 - progress bars
- which can currently be tied to various combat log events, such as:
+
+which can currently be tied to various combat log events, such as:
 * auras gained/refreshed
 * auras (& spells) dispelled
 * spell cast start
