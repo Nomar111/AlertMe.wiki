@@ -24,7 +24,8 @@ Example screenshot of setting up alerts in the options window:
 ![Setup aura alerts](https://github.com/Nomar111/AlertMe/blob/master/Wiki/2020-10-14%2001_41_47-World%20of%20Warcraft.png)
 
 Next up:
-- Testing & getting release-ready
+- Testing, Bugfixing & getting release-ready
+- Documentation
 
 Possible features in the future:
 * Enemy cooldowns as bars/icons
