@@ -1,5 +1,3 @@
-# Welcome to the AlertMe wiki!
-
 ## Introduction
 AlertMe is a World of Warcraft Classic addon, mainly directed towards PvP. It offers a variety of alerts:
 - sounds
