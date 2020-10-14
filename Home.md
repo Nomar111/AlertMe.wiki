@@ -21,14 +21,15 @@ The sources of these events can be enemy or friendly players* around you, meanin
 
 The addon comes with a package of around 100 pvp relevant text-to-speech sounds, which can of course be extended by your own sounds, using LibSharedMedia. A pre-defined profile with example alerts can be used as reference.
 
-Example screenshot of setting up alerts in the options window:
+
+## Example screenshot
 ![Setup aura alerts](https://github.com/Nomar111/AlertMe/blob/master/Wiki/2020-10-14%2001_41_47-World%20of%20Warcraft.png)
 
-## Next up:
+### Next up:
 - Testing, Bugfixing & getting release-ready
 - Documentation
 
-## Possible features in the future:
+### Possible features in the future:
 * Enemy cooldown tracking
 * Icons for visualization
 * Communication of relevant combatlog info between addon users
