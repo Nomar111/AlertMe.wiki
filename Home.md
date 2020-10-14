@@ -26,8 +26,9 @@ The addon comes with a package of around 100 pvp relevant text-to-speech sounds,
 ![Setup alert](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_alert_gain.png)
 
 ### Next up
-- Testing, Bugfixing & getting release-ready
+- Testing, bugfixing & getting release-ready
 - Documentation
+- Curseforge
 
 ### Possible future features
 * Icons for visualization
