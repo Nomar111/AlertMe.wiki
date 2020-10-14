@@ -25,4 +25,4 @@ Here you can set up the source and target unit filters for that event/spell/aura
 
 ### Text Alerts
 
-### Sound ALerts
+### Sound Alerts
