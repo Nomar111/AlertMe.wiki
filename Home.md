@@ -13,9 +13,7 @@ The sources of these events can be enemy or friendly players* around you, meanin
 
 *NPCs currently possible, but not the main focus of this addon at this point.
 
-Shoutouts to LibClassicDurations and Ace3 for making my life a lot easier. Also, this whole work has been heavily inspired by other great addons. Mainly WeakAuras (+discord community!), Grid2, Shadowed Unit Frames, ElvUI/TukUi and many many more. 
-
-The addon comes with a pack of around 100 pvp relevant text-to-speech sound alerts and can of course be extended by our own sounds with LibSharedMedia.
+The addon comes with a pack of around 100 pvp relevant text-to-speech sound alerts which can of course be extended by your own sounds with LibSharedMedia.
 
 Example screenshot of setting up alerts in the options window:
 ![Setup aura alerts](https://github.com/Nomar111/AlertMe/blob/master/Wiki/2020-10-14%2001_41_47-World%20of%20Warcraft.png)
@@ -27,3 +25,11 @@ Possible features in the future:
 * Enemy cooldown bars/icons
 * Communication of relevant combatlog info between addon users
 * Icons for visualization
+
+Shoutouts to:
+- the Ace3 guys
+- d87 (LibClassicDurations) for making WoW Classic playable
+- the authors of LibCandyBar and LibSharedMedia
+- the whole WeakAuras/wago.io team and their discord community
+- StormFX for his neat little widgets
+- and many more authors of great addons that have been an inspiration like: Grid2, Shadowed Unit Frames, ElvUI/TukUi, Prat, DBM, Plater,...
