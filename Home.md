@@ -23,18 +23,18 @@ The addon comes with a package of around 100 pvp relevant text-to-speech sounds,
 
 
 ## Example screenshot
-![Alert setup](https://github.com/Nomar111/AlertMe/blob/master/Wiki/Alert_Gain.png)
+![Setup alert](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_alert_gain.png)
 
-### Next up:
+### Next up
 - Testing, Bugfixing & getting release-ready
 - Documentation
 
-### Possible future features:
+### Possible future features
 * Icons for visualization
 * Enemy cooldown tracking
 * Communication of relevant combatlog info between addon users
 
-### Shoutouts to:
+### Shoutouts
 - the Ace3 guys
 - d87 (LibClassicDurations) for making my life much easier
 - the authors of LibCandyBar and LibSharedMedia
