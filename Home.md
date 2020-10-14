@@ -1,7 +1,7 @@
 # Welcome to the AlertMe wiki!
 
 ## Introduction
-AlertMe is a World of Warcraft Classic addon, mainly directed to PvPers. It offers a variety of alerts (text, sounds, bars
+AlertMe is a World of Warcraft Classic addon, mainly directed to PvPers. It offers a variety of alerts (text as in chat window messages, or own scrollling text frame, sounds, progress bars
  more to come) that can be tied to various combat log events: 
 * auras gained/refreshed
 * auras (&spells) dispelled
