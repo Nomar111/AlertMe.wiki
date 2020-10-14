@@ -19,4 +19,4 @@ By clicking the green "+" icon you can set a specific sound alert for that spell
 
 ### Setup source & targets units
 Here you can set up the source and target unit filters for that event/spell/aura combo.
-https://github.com/Nomar111/AlertMe/blob/master/Wiki/unit_selection.png
+![Unit selection](https://github.com/Nomar111/AlertMe/blob/master/Wiki/unit_selection.png)
