@@ -17,4 +17,6 @@ To add a spell/aura just click into the input text field. A autocompletion featu
 By clicking the red "x" you can remove the aura again.
 By clicking the green "+" icon you can set a specific sound alert for that spell/aura. More on that later.
 
-
+### Setup source & targets units
+Here you can set up the source and target unit filters for that event/spell/aura combo.
+https://github.com/Nomar111/AlertMe/blob/master/Wiki/unit_selection.png
