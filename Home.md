@@ -18,6 +18,13 @@ This allows you to:
 
 The addon comes with a package of around 100 pvp relevant text-to-speech sounds, which can of course be extended by your own sounds, using LibSharedMedia. A pre-defined profile with some example alerts can be looked into as reference.
 
+## Use cases
+* Detect important short term buffs & potions on enemy players around you: FAP, LIP, BoP,... (and announce them to your teammates)
+* Detect if those buffs have been dispelled
+* Announce your own spell casts
+* Play a sound whenever someone pops a cooldown around you (Perception, Presence of Mind, Divins Shield,...)
+* ...
+
 
 ## Example screenshot
 ![Setup alert](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_alert_gain.png)
