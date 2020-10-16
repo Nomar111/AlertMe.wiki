@@ -20,7 +20,7 @@ The addon comes with a package of around 100 pvp relevant text-to-speech sounds,
 
 ## Some use cases
 * Detect and announce important short term buffs & potions on enemy players around you: FAP, LIP, BoP, Recklessness,...
-* Detect if those buffs have been dispelled
+* Alert when those buffs have been dispelled
 * Announce your own spell casts to teammates so they don't break your CC (Sheep, Blind, Hibernate,...)
 * Play sound alerts whenever someone pops a cooldown around you (Perception, Presence of Mind, Divine Shield,...)
 * and many more due to the generic approach of the addon
