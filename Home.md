@@ -6,9 +6,7 @@ AlertMe is a World of Warcraft Classic addon, mainly directed towards PvP. It of
 - Text displayed in chat frames (for yourself only)
 - Chat messages to friendly players 
 
-...which can currently be tied to various combatlog events. 
-
-This allows you to...
+...which can currently be tied to various combatlog events. This allows you to...
 * detect certain buffs and debuffs and their remaining durations
 * monitor dispels
 * realize when certain spells are being cast or have been cast successfully
@@ -18,17 +16,17 @@ This allows you to...
 
 The addon comes with a package of around 100 pvp relevant text-to-speech sounds, which can of course be extended by your own sounds, using LibSharedMedia. A pre-defined profile with some example alerts can be looked into as reference.
 
-## Some use cases
+### Some Use Cases
 * Detect and announce important short term buffs & potions on enemy players around you: FAP, LIP, BoP, Recklessness,...
 * Alert when those buffs have been dispelled
 * Announce your own spell casts to teammates so they don't break your CC (Sheep, Blind, Hibernate,...)
 * Play sound alerts whenever someone pops a cooldown around you (Perception, Presence of Mind, Divine Shield,...)
 * and many more due to the generic approach of the addon
 
-## Example - Setup
+### Example - Setup
 ![Setup alert](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_alert.png)
 
-## Example - Progress bar & Scrolling Text Frame
+### Example - Progress bar & Scrolling Text Frame
 ![Alerts](https://github.com/Nomar111/AlertMe/blob/master/Wiki/alert_progress_scrolling.png)
 
 ### Possible future features
