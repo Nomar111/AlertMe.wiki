@@ -22,7 +22,10 @@ Here you can set up the source and target unit filters for that event/spell/aura
 ![Unit selection](https://github.com/Nomar111/AlertMe/blob/master/Wiki/unit_selection.png)
 
 ### Display Settings
+Show a progress bar for aura events. Bar placement and layout can bet setup in AlertMe options.
 
 ### Text Alerts
+Show text alerts to yourself in chat windows or AlertMe's own scrolling text frame. Announce to your teammates in various channels or even whisper them.
 
 ### Sound Alerts
+Either you setup one sound alert for all spells/auras or you define those sounds per spell.
