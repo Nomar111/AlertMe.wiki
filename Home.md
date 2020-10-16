@@ -1,14 +1,14 @@
 ## Introduction
 AlertMe is a World of Warcraft Classic addon, mainly directed towards PvP. It offers a variety of alerts:
-- sounds
-- progress bars
-- text displayed in a scrolling text frame
-- text displayed in chat frames (for yourself only)
-- chat messages to friendly players 
+- Sounds
+- Progress bars
+- Text displayed in a scrolling text frame
+- Text displayed in chat frames (for yourself only)
+- Chat messages to friendly players 
 
-...which can currently be tied to various combat log events. 
+...which can currently be tied to various combatlog events. 
 
-This allows you to:
+This allows you to...
 * detect certain buffs and debuffs and their remaining durations
 * monitor dispels
 * realize when certain spells are being cast or have been cast successfully
@@ -18,17 +18,15 @@ This allows you to:
 
 The addon comes with a package of around 100 pvp relevant text-to-speech sounds, which can of course be extended by your own sounds, using LibSharedMedia. A pre-defined profile with some example alerts can be looked into as reference.
 
-## Use cases
-* Detect important short term buffs & potions on enemy players around you: FAP, LIP, BoP,... (and announce them to your teammates)
+## Some use cases
+* Detect and announce important short term buffs & potions on enemy players around you: FAP, LIP, BoP, Recklessness,...
 * Detect if those buffs have been dispelled
-* Announce your own spell casts
-* Play a sound whenever someone pops a cooldown around you (Perception, Presence of Mind, Divins Shield,...)
-* ...
-
+* Announce your own spell casts to teammates so they don't break your CC (Sheep, Blind, Hibernate,...)
+* Play sound alerts whenever someone pops a cooldown around you (Perception, Presence of Mind, Divine Shield,...)
+* and many more due to the generic approach of the addon
 
 ## Example screenshot
 ![Setup alert](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_alert_gain.png)
-
 
 ### Possible future features
 * Glow for unitframes - maybe support for BattlegroundsTargetClassic
