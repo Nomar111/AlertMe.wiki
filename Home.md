@@ -22,19 +22,9 @@ The addon comes with a package of around 100 pvp relevant text-to-speech sounds,
 ## Example screenshot
 ![Setup alert](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_alert_gain.png)
 
-### Next up
-- Testing, bugfixing & getting release-ready
-- Documentation
-- Curseforge
 
 ### Possible future features
+* Glow for unitframes - maybe support for BattlegroundsTargetClassic
 * Icons for visualization
 * Enemy cooldown tracking
 * Communication of relevant combatlog info between addon users
-
-### Shoutouts
-- the Ace3 guys
-- d87 (LibClassicDurations) for making my life much easier
-- the authors of LibCandyBar and LibSharedMedia
-- the whole WeakAuras/wago.io team and their discord community 
-- and many more authors of great addons that have been an inspiration like: Grid2, Shadowed Unit Frames, ElvUI/TukUi, Prat, DBM, Plater,...
