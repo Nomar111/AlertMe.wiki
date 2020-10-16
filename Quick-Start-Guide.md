@@ -1,5 +1,5 @@
 ## Options
-If you open alertMe the first time it won't do anything by itself. 
+If you open AlertMe the first time it won't do anything by itself. 
 You can open the Options window by either clicking the AlertMe minimap icon or by typing /alertme in chat.
 
 ## Examples Profile
