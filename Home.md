@@ -25,11 +25,14 @@ The addon comes with a package of around 100 pvp relevant text-to-speech sounds,
 * Play sound alerts whenever someone pops a cooldown around you (Perception, Presence of Mind, Divine Shield,...)
 * and many more due to the generic approach of the addon
 
-## Example screenshot
-![Setup alert](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_alert_gain.png)
+## Example screenshot - Setup
+![Setup alert](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_alert.png)
+
+## Example screenshot - Progress bar & Scrolling Text Frame
+![Alerts](https://github.com/Nomar111/AlertMe/blob/master/Wiki/alert_progress_scrolling.png)
 
 ### Possible future features
-* Glow for friendly unitframes. Maybe even support for enemy unitframes like BattlegroundsTargetClassic.
-* Icons for visualization.
-* Enemy cooldown tracking.
-* Communication of relevant combatlog info between addon users.
+* Glow for friendly unitframes, maybe even support for enemy unitframes like BattlegroundsTargetClassic.
+* Icons for visualization
+* Enemy cooldown tracking
+* Communication of relevant combatlog info between addon users
