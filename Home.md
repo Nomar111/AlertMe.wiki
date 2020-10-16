@@ -14,7 +14,7 @@ This allows you to:
 * realize when certain spells are being cast or have been cast successfully
 * trace interrupts and resulting spell lockouts
 
-The sources of these events can be enemy or friendly players* around you, meaning in combat log range. However, that doesn't necessarily mean that you need to have these players in target or in your group. Since World of Warcraft Classic isn't giving away this information very easily, there are several mechanics in place, which will estimate missing parts as good as possible. The motto here being: A slightly incorrect duration on an alert is better than no alert at all.
+...**on anyone* within combatlog range!** Since World of Warcraft Classic isn't giving away this information very easily, there are several mechanics in place, which will estimate missing parts as good as possible. 
 
 *NPCs also possible, but not the main focus of this addon at this point.
 
