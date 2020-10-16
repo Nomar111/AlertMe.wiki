@@ -29,7 +29,7 @@ The addon comes with a package of around 100 pvp relevant text-to-speech sounds,
 ![Setup alert](https://github.com/Nomar111/AlertMe/blob/master/Wiki/setup_alert_gain.png)
 
 ### Possible future features
-* Glow for unitframes - maybe support for BattlegroundsTargetClassic
-* Icons for visualization
-* Enemy cooldown tracking
-* Communication of relevant combatlog info between addon users
+* Glow for friendly unitframes. Maybe even support for enemy unitframes like BattlegroundsTargetClassic.
+* Icons for visualization.
+* Enemy cooldown tracking.
+* Communication of relevant combatlog info between addon users.
