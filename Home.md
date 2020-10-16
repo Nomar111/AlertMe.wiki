@@ -16,9 +16,7 @@ This allows you to:
 
 **...on anyone within combatlog range!** Since World of Warcraft Classic isn't giving away this information very easily, there are several mechanics in place which will estimate missing parts as good as possible. 
 
-*NPCs also possible, but not the main focus of this addon at this point.
-
-The addon comes with a package of around 100 pvp relevant text-to-speech sounds, which can of course be extended by your own sounds, using LibSharedMedia. A pre-defined profile with example alerts can be used as reference.
+The addon comes with a package of around 100 pvp relevant text-to-speech sounds, which can of course be extended by your own sounds, using LibSharedMedia. A pre-defined profile with some example alerts can be looked into as reference.
 
 
 ## Example screenshot
