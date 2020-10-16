@@ -14,7 +14,7 @@ This allows you to:
 * realize when certain spells are being cast or have been cast successfully
 * trace interrupts and resulting spell lockouts
 
-...**on anyone* within combatlog range!** Since World of Warcraft Classic isn't giving away this information very easily, there are several mechanics in place, which will estimate missing parts as good as possible. 
+**...on anyone within combatlog range!** Since World of Warcraft Classic isn't giving away this information very easily, there are several mechanics in place, which will estimate missing parts as good as possible. 
 
 *NPCs also possible, but not the main focus of this addon at this point.
 
