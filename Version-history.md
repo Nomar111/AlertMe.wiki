@@ -7,6 +7,7 @@
 * added castbars
 * added %targetName (player's current target) and %mouseoverName (player's current mouseover) to messages
 * minor bugfixes
+![cast bar](https://github.com/Nomar111/AlertMe/blob/master/Wiki/cast_bar.png)
 
 ### 1.1.0
 * added glow to unitframes
