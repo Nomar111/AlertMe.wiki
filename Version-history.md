@@ -6,7 +6,7 @@
 ### 1.2.0
 * added castbars
 * added %targetName (player's current target) and %mouseoverName (player's current mouseover) to messages
-* bugfixes
+* minor bugfixes
 
 ### 1.1.0
 * added glow to unitframes
