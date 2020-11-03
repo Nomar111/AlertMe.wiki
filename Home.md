@@ -1,6 +1,6 @@
 ## Introduction
 AlertMe is a World of Warcraft Classic addon, mainly directed towards PvP. It offers a variety of alerts:
-- Sounds
+- Sounds (pvp sound pack included)
 - Progress bars (used as casting bars or remaining buff duration)
 - Text displayed in a scrolling text frame
 - Text displayed in chat frames (for yourself only)
